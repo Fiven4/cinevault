@@ -1,0 +1,42 @@
+name: pr6
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.1
+  cupertino_icons: ^1.0.2
+  flutter_svg: ^2.0.11+1
+
+  # For State Management
+  provider: ^6.1.2
+
+  # For Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # For simple key-value storage
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Required for code generation with Hive
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+  flutter_svg: ^2.0.7
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
